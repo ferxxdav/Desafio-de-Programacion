@@ -1,2 +1,8 @@
-# Desafio-de-Programacion
-Proyecto en lenguaje Java realizado como actividad para la clase de programación en la universidad donde estudio.
+Y tu computadora se va a explotar en
+3...
+2...
+1...
+
+KABOOOOOOOOMMMM.
+
+No sabia que poner aqui :'c
